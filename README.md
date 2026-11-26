@@ -1,3 +1,5 @@
+> **Finished, read-only.** This repository is archived; current work is at https://github.com/weiscadence.
+
 # REALIZED
 
 <!-- Judge front door. The repo root carries build notes next to judge docs because the
